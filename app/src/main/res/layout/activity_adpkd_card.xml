@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:scrollbars="vertical"
+    tools:context=".adpkd_card">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar2"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@color/dark_blue"
+        android:minHeight="?attr/actionBarSize"
+        android:theme="?attr/actionBarTheme"
+        tools:ignore="MissingConstraints">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/back_btn_egfrresult"
+                android:contentDescription="back_btn_setting"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/transperent"
+                app:srcCompat="@drawable/back"
+                tools:ignore="MissingConstraints"
+                android:layout_marginBottom="14dp"
+                android:layout_alignParentBottom="true"/>
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ADPKD disease prediction"
+                android:textColor="@color/white"
+                android:layout_centerInParent="true"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="14dp"
+                android:layout_alignParentBottom="true"
+                />
+
+        </RelativeLayout>
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            >
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Number of Cysts: *"
+                android:textColor="#117FD7"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:paddingLeft="10dp"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textSize="18sp"/>
+
+            <EditText
+                android:id="@+id/serum_creatinine"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:background="@drawable/border"
+                android:hint="Enter your value"
+                android:imeOptions="actionDone"
+                android:inputType="numberDecimal"
+                android:maxLength="30"
+                android:padding="10dp"
+                android:scrollHorizontally="true"
+                android:textColor="@color/gray"
+                android:textColorHint="@color/gray"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Age: *"
+                android:gravity="center_vertical"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textColor="#117FD7"
+                android:textStyle="bold"
+                android:paddingLeft="10dp"
+                android:textSize="18sp"/>
+
+            <EditText
+                android:id="@+id/age"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:hint="Enter your age"
+                android:textColor="@color/gray"
+                android:textColorHint="@color/gray"
+                android:padding="10dp"
+                android:maxLength="3"
+                android:imeOptions="actionDone"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:scrollHorizontally="true"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Gender: *"
+                android:gravity="center_vertical"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingLeft="10dp"
+                android:textColor="#117FD7"/>
+
+            <Spinner
+                android:id="@+id/spinner"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:popupBackground="#FFFFFF"
+                android:padding="10dp"
+
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:paddingLeft="10dp"
+                android:gravity="center_vertical"
+                android:text="Family History of : * (ADPKD)"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#117FD7"/>
+
+            <Spinner
+                android:id="@+id/spinner2"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:popupBackground="#FFFFFF"
+                android:padding="10dp"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Diabetes:*"
+                android:gravity="center_vertical"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingLeft="10dp"
+                android:textColor="#117FD7"/>
+
+            <Spinner
+                android:id="@+id/spinner3"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:popupBackground="#FFFFFF"
+                android:padding="10dp"
+
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:paddingLeft="10dp"
+                android:gravity="center_vertical"
+                android:text="Genetics : *"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#117FD7"/>
+
+            <Spinner
+                android:id="@+id/spinner4"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:popupBackground="#FFFFFF"
+                android:padding="10dp"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Kidney Size: * (cm)"
+                android:textColor="#117FD7"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:paddingLeft="10dp"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textSize="18sp"/>
+
+            <EditText
+                android:id="@+id/kidney_size"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:background="@drawable/border"
+                android:hint="Enter your value"
+                android:imeOptions="actionDone"
+                android:inputType="numberDecimal"
+                android:maxLength="30"
+                android:padding="10dp"
+                android:scrollHorizontally="true"
+                android:textColor="@color/gray"
+                android:textColorHint="@color/gray"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Blood Pressure: * (mmHg)"
+                android:gravity="center_vertical"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textColor="#117FD7"
+                android:textStyle="bold"
+                android:paddingLeft="10dp"
+                android:textSize="18sp"/>
+
+            <EditText
+                android:id="@+id/blood_pressure"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:hint="Enter your value"
+                android:textColor="@color/gray"
+                android:textColorHint="@color/gray"
+                android:padding="10dp"
+                android:maxLength="3"
+                android:imeOptions="actionDone"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:scrollHorizontally="true"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="Serum Creatinine: * (mg/dL)"
+                android:gravity="center_vertical"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingLeft="10dp"
+                android:textColor="#117FD7"/>
+
+            <EditText
+                android:id="@+id/serum_creatinine_adpkd"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:hint="Enter your value"
+                android:textColor="@color/gray"
+                android:textColorHint="@color/gray"
+                android:padding="10dp"
+                android:maxLength="3"
+                android:imeOptions="actionDone"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:scrollHorizontally="true"
+                />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:text="gfr: * (mg/dL)"
+                android:gravity="center_vertical"
+                android:layout_marginRight="50dp"
+                android:layout_marginLeft="50dp"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:paddingLeft="10dp"
+                android:textColor="#117FD7"/>
+
+            <EditText
+                android:id="@+id/gfr_value"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/border"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="50dp"
+                android:hint="Enter your value"
+                android:textColor="@color/gray"
+                android:textColorHint="@color/gray"
+                android:padding="10dp"
+                android:maxLength="3"
+                android:imeOptions="actionDone"
+                android:inputType="number"
+                android:textSize="16sp"
+                android:scrollHorizontally="true"
+                android:layout_marginBottom="50dp"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="60dp"
+                >
+                <Button
+                    android:id="@+id/submit_btn"
+                    android:layout_width="120dp"
+                    android:layout_height="50dp"
+                    android:hint="Calculate"
+                    android:textColorHint="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:background="@drawable/border2"
+                    />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>

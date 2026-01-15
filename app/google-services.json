@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "980625601265",
+    "project_id": "adpkdproject",
+    "storage_bucket": "adpkdproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980625601265:android:d35b7e5fc5fea2d5acef50",
+        "android_client_info": {
+          "package_name": "com.babai420.adpkd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0sU9rX9pvkRS-DzYP-cPn_0DqiWgS46Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

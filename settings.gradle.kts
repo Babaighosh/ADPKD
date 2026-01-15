@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        jcenter()
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        maven(url = "https://jitpack.io")
+        google()
+        jcenter()
+    }
+}
+
+rootProject.name = "ADPKD"
+include(":app")

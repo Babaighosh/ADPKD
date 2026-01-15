@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="blue">#008DFF</color>
+    <color name="gray">#373636</color>
+    <color name="green">#35FF00</color>
+    <color name="lightgreen">#AAF803</color>
+    <color name="orange">#FF8400</color>
+    <color name="yellow">#F8E402</color>
+    <color name="red">#FA0202</color>
+    <color name="transperent">#00FA0202</color>
+    <color name="lightgray">#DEDDDD</color>
+    <color name="lightblue">#E5F2FF</color>
+    <color name="lightblue2">#3296F8</color>
+    <color name="lightmagenta">#CFFFFA</color>
+    <color name="dark_blue">#0077FF</color>
+    <color name="dark_blue2">#2785FF</color>
+    <color name="dark_gray">#333333</color>
+
+//for light theme
+
+        <color name="light_primary">#FFFFFF</color>
+        <color name="light_primary_variant">#E0E0E0</color>
+        <color name="light_background">#F5F5F5</color>
+        <color name="black">#000000</color>
+
+
+    //for dark theme
+
+        <color name="dark_primary">#121212</color>
+        <color name="dark_primary_variant">#1E1E1E</color>
+        <color name="dark_background">#303030</color>
+        <color name="white">#FFFFFF</color>
+
+</resources>
+
+
+
+
